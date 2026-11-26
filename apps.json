@@ -1,5 +1,5 @@
 [
-  { "url": "https://github.com/frappe/erpnext",   "branch": "v16.50.0" },
+  { "url": "https://github.com/frappe/erpnext",   "branch": "v16.60.0" },
   { "url": "https://github.com/frappe/hrms",      "branch": "v16.50.0" },
   { "url": "https://github.com/frappe/telephony", "branch": "develop" },
   { "url": "https://github.com/frappe/helpdesk",  "branch": "v1.30.2" },
